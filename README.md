@@ -95,3 +95,8 @@ Want to help add to this project? See [CONTRIBUTING.md](CONTRIBUTING.md). Contri
 ## 🎬 Promo video
 
 [Watch the 5-second Xgo promo for this package](promo.mp4)
+
+
+## Package picture
+
+Xgo AI Contracts uses the Xgo realistic professional v4 picture (deep navy/gold, adult presentation, no cartoon/kid look), embedded as the hero/guide picture in `the package picture pack`. Image: AI-generated realistic picture — not a photograph. Honest limits: XgoAIRoyalty splits demo payments for a model between its creators in basis points (10,000 = 100%) and….
